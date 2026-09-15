@@ -26,7 +26,7 @@ My background combines data engineering, software development and BI, with exper
 
 **Data Engineering**
 
-Python · PySpark · Spark · SQL · AWS · Airflow
+Python · PySpark · Spark · SQL · AWS · Data Pipelines · Data Quality
 
 **Analytics & BI**
 
@@ -47,23 +47,23 @@ SQL Server · PostgreSQL · MySQL · Oracle · MongoDB
 ### Data Engineering
 
 * **[Insurance Data Lakehouse](https://github.com/aleroberto/insurance-data-lakehouse-pipeline)**
-  Data lakehouse pipeline using Python, PySpark, Airflow, MinIO and PostgreSQL.
+  Data lakehouse project using Python, PySpark and cloud-oriented data engineering concepts.
 
 * **[Pharma Data Platform](https://github.com/aleroberto/pharma-data-platform)**
   Data platform using Bronze, Silver and Gold layers, PySpark and data quality validation.
 
-* **[Order Fulfillment Pipeline](https://github.com/aleroberto/order-fulfillment-pipeline)**
-  Event-driven platform using Java, Spring Boot and Kafka, applying Clean Architecture and DDD.
-
-### Data & Analytics
-
 * **[Pengyn Intelligence](https://github.com/aleroberto/pengyn-intelligence)**
   Data reconciliation, quality and operational intelligence project.
+
+### Data & Analytics
 
 * **[Sales & Delivery Database](https://github.com/aleroberto/sales-delivery-database-sql)**
   Relational database project covering data modeling, SQL Server, T-SQL, queries and reporting.
 
 ### Software Engineering
+
+* **[Order Fulfillment Pipeline](https://github.com/aleroberto/order-fulfillment-pipeline)**
+  Event-driven platform using Java, Spring Boot and Kafka, applying Clean Architecture and DDD.
 
 * **[Spring Boot User Management](https://github.com/aleroberto/spring-boot-user-management)**
   REST API built with Java and Spring Boot using Spring Data JPA, Hibernate and H2.
