@@ -1,16 +1,88 @@
-## Hi there 👋
+# Alexandre Roberto
 
-<!--
-**aleroberto/aleroberto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Engineer | Analytics | Software Engineering
 
-Here are some ideas to get you started:
+I work across the data lifecycle, from data ingestion and transformation to data quality, analytics and business use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My background combines data engineering, software development and BI, with experience in Python, SQL, Spark, AWS, Java, relational databases and Power BI.
+
+> I like to understand the problem before thinking about the solution.
+
+---
+
+## Areas of Interest
+
+* Data Engineering
+* Data Quality
+* Data & Analytics
+* Data Pipelines and ELT
+* Cloud Data Platforms
+* Software Engineering
+* Business-oriented data solutions
+
+---
+
+## Technologies
+
+**Data Engineering**
+
+Python · PySpark · Spark · SQL · AWS · Airflow
+
+**Analytics & BI**
+
+Power BI · DAX · Power Query · Data Modeling
+
+**Software Engineering**
+
+Java · Spring Boot · C# · REST APIs · Git
+
+**Databases**
+
+SQL Server · PostgreSQL · MySQL · Oracle · MongoDB
+
+---
+
+## Featured Projects
+
+### Data Engineering
+
+* **[Insurance Data Lakehouse](https://github.com/aleroberto/insurance-data-lakehouse-pipeline)**
+  Data lakehouse pipeline using Python, PySpark, Airflow, MinIO and PostgreSQL.
+
+* **[Pharma Data Platform](https://github.com/aleroberto/pharma-data-platform)**
+  Data platform using Bronze, Silver and Gold layers, PySpark and data quality validation.
+
+* **[Order Fulfillment Pipeline](https://github.com/aleroberto/order-fulfillment-pipeline)**
+  Event-driven platform using Java, Spring Boot and Kafka, applying Clean Architecture and DDD.
+
+### Data & Analytics
+
+* **[Pengyn Intelligence](https://github.com/aleroberto/pengyn-intelligence)**
+  Data reconciliation, quality and operational intelligence project.
+
+* **[Sales & Delivery Database](https://github.com/aleroberto/sales-delivery-database-sql)**
+  Relational database project covering data modeling, SQL Server, T-SQL, queries and reporting.
+
+### Software Engineering
+
+* **[Spring Boot User Management](https://github.com/aleroberto/spring-boot-user-management)**
+  REST API built with Java and Spring Boot using Spring Data JPA, Hibernate and H2.
+
+---
+
+## Education
+
+**MBA — Artificial Intelligence and Data Science**
+Universidade Anhembi Morumbi · 2026–2027
+
+**MBA — Data Engineering**
+Faculdade Impacta · 2025–2027
+
+**Technology Degree — Systems Analysis and Development**
+Universidade Anhembi Morumbi · 2019–2021
+
+---
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/alexandre-roberto-22013b437/) · [GitHub](https://github.com/aleroberto) · [Email](mailto:alexandreroberto2@gmail.com)
