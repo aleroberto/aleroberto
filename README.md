@@ -45,7 +45,10 @@ SQL Server · PostgreSQL · MySQL · Oracle · MongoDB
 * **[Insurance Data Lakehouse](https://github.com/aleroberto/insurance-data-lakehouse-pipeline)**
   Data lakehouse project using Python, PySpark and cloud-oriented data engineering concepts.
 
-* **[Pharma Data Platform](https://github.com/aleroberto/scalable-data-pipelines)**
+* **[Exchange Rate Pipeline](https://github.com/aleroberto/exchange-rate-pipelne-llm)**
+  Data pipeline for ingestion, validation, transformation and enrichment using an LLM.
+  
+* **[Scalable Data Pipelines](https://github.com/aleroberto/scalable-data-pipelines)**
   Architectural study for scalable data pipelines.
 
 * **[Pengyn Intelligence](https://github.com/aleroberto/pengyn-intelligence)**
@@ -58,8 +61,8 @@ SQL Server · PostgreSQL · MySQL · Oracle · MongoDB
 
 ### Software Engineering
 
-* **[Order Fulfillment Pipeline](https://github.com/aleroberto/order-fulfillment-pipeline)**
-  Event-driven platform using Java, Spring Boot and Kafka, applying Clean Architecture and DDD.
+* **[Spring Boot Notification Microservice](https://github.com/aleroberto/spring-notification-microservice)**
+  Spring-based microservice for sending notifications, featuring scheduling, history, and cancellation support.
 
 * **[Spring Boot User Management](https://github.com/aleroberto/spring-boot-user-management)**
   REST API built with Java and Spring Boot using Spring Data JPA, Hibernate and H2.
