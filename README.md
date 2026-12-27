@@ -67,6 +67,13 @@ SQL Server · PostgreSQL · MySQL · Oracle · MongoDB
 * **[Spring Boot User Management](https://github.com/aleroberto/spring-boot-user-management)**
   REST API built with Java and Spring Boot using Spring Data JPA, Hibernate and H2.
 
+
+### Guide
+
+* **[Scalable Data Pipelines — Decision Guide](https://github.com/aleroberto/scalable-data-pipelines-decision-guide)**
+  A practical guide for making architectural decisions in Data Engineering.
+  
+
 ---
 
 ## Education
