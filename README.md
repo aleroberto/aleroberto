@@ -1,9 +1,7 @@
 # Alexandre Roberto
 
 ### Data Engineer | Analytics | Software Engineering
-
 I work across the data lifecycle, from data ingestion and transformation to data quality, analytics and business use.
-
 My background combines data engineering, software development and BI, with experience in Python, SQL, Spark, AWS, Java, relational databases and Power BI.
 
 > I like to understand the problem before thinking about the solution.
@@ -33,11 +31,9 @@ Python · PySpark · Spark · SQL · AWS · Data Pipelines · Data Quality
 Power BI · DAX · Power Query · Data Modeling
 
 **Software Engineering**
-
 Java · Spring Boot · C# · REST APIs · Git
 
 **Databases**
-
 SQL Server · PostgreSQL · MySQL · Oracle · MongoDB
 
 ---
@@ -49,7 +45,7 @@ SQL Server · PostgreSQL · MySQL · Oracle · MongoDB
 * **[Insurance Data Lakehouse](https://github.com/aleroberto/insurance-data-lakehouse-pipeline)**
   Data lakehouse project using Python, PySpark and cloud-oriented data engineering concepts.
 
-* **[Pharma Data Platform]([https://github.com/aleroberto/scalable-data-pipelines])**
+* **[Pharma Data Platform](https://github.com/aleroberto/scalable-data-pipelines)**
   Architectural study for scalable data pipelines.
 
 * **[Pengyn Intelligence](https://github.com/aleroberto/pengyn-intelligence)**
