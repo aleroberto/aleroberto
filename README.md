@@ -49,8 +49,8 @@ SQL Server · PostgreSQL · MySQL · Oracle · MongoDB
 * **[Insurance Data Lakehouse](https://github.com/aleroberto/insurance-data-lakehouse-pipeline)**
   Data lakehouse project using Python, PySpark and cloud-oriented data engineering concepts.
 
-* **[Pharma Data Platform](https://github.com/aleroberto/pharma-data-platform)**
-  Data platform using Bronze, Silver and Gold layers, PySpark and data quality validation.
+* **[Pharma Data Platform]([https://github.com/aleroberto/scalable-data-pipelines])**
+  Architectural study for scalable data pipelines.
 
 * **[Pengyn Intelligence](https://github.com/aleroberto/pengyn-intelligence)**
   Data reconciliation, quality and operational intelligence project.
